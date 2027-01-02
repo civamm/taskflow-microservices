@@ -1,0 +1,33 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+
+
+### Get all users
+GET http://localhost:8081/api/users
+
+### Create first user
+POST http://localhost:8081/api/users
+Content-Type: application/json
+
+{
+  "name": "Rahul",
+  "email": "rahul@example.com"
+}
+
+### Create second user
+POST http://localhost:8081/api/users
+Content-Type: application/json
+
+{
+  "name": "Amit",
+  "email": "amit@example.com"
+}
+
+### Get user by ID
+GET http://localhost:8081/api/users/1
+
+### Get all users again
+GET http://localhost:8081/api/users
